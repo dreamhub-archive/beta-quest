@@ -1,0 +1,103 @@
+"a" = (/turf/snow,/area)
+"b" = (/turf/factory/black,/area)
+"c" = (/turf/snow,/turf/farm/fence{icon_state = "UL"},/area)
+"d" = (/turf/snow,/turf/farm/fence{icon_state = "H1"},/area)
+"e" = (/turf/snow,/turf/farm/fence{icon_state = "H2"},/area)
+"f" = (/turf/snow,/turf/farm/fence{icon_state = "H3"},/area)
+"g" = (/turf/snow,/turf/farm/fence{icon_state = "UR"},/area)
+"h" = (/turf/snow,/turf/farm/fence{icon_state = "L2"},/area)
+"i" = (/turf/snow,/turf/snow{icon_state = "3"},/area)
+"j" = (/turf/snow,/turf/farm/fence{icon_state = "L1"},/area)
+"k" = (/turf/snow{icon_state = "2"},/area)
+"l" = (/turf/snow{icon_state = "1"},/area)
+"m" = (/turf/snow,/turf/objects/junk_low{icon_state = "puddle1"},/area)
+"n" = (/mob/monster/W1A7_Frost_Field/W1A7_Frost_Field_Spawner,/turf/snow,/area)
+"o" = (/turf/snow{icon_state = ""},/turf/farm/fence{icon_state = "L1"},/area)
+"p" = (/turf/snow,/turf/objects/junk_low{icon_state = "puddle2"},/area)
+"q" = (/turf/snow,/turf/objects/junk_low{icon_state = "spill4"},/area)
+"r" = (/turf/snow,/turf/floor/dirt/outside_uleft,/area)
+"s" = (/turf/snow,/turf/floor/dirt/north_edge,/area)
+"t" = (/turf/snow,/turf/floor/dirt/north_edge,/turf/farm/fence{icon_state = "LL"},/area)
+"u" = (/turf/snow,/turf/floor/dirt/north_edge,/turf/farm/fence{icon_state = "H2"},/area)
+"v" = (/turf/snow,/turf/floor/dirt/north_edge,/turf/objects/construction_barrier/east1,/area)
+"w" = (/turf/snow,/turf/floor/dirt/inside_uleft,/area)
+"x" = (/turf/city/street/sidewalk/omni,/area)
+"y" = (/turf/city/street/sidewalk/omni,/turf/objects/junk_low{icon_state = "drawing2"},/area)
+"z" = (/turf/snow,/turf/floor/dirt/west_edge,/area)
+"A" = (/turf/floor/dirt/dirt_floor,/turf/objects/construction_barrier/east2,/area)
+"B" = (/turf/city/street/road,/area)
+"C" = (/turf/city/street/road,/turf/zone_lines/frost_field_to_city,/area)
+"D" = (/turf/snow,/turf/floor/dirt/outside_lleft,/area)
+"E" = (/turf/snow,/turf/floor/dirt/inside_lleft,/area)
+"F" = (/turf/city/street/road,/turf/objects/construction_barrier/east1,/area)
+"G" = (/turf/snow,/turf/floor/dirt/inside_uleft,/turf/objects/construction_barrier/east1,/area)
+"H" = (/turf/city/street/road_stripe_ew,/turf/objects/construction_barrier/east2,/area)
+"I" = (/turf/city/street/road_stripe_ew,/area)
+"J" = (/turf/city/street/road_stripe_ew,/turf/zone_lines/frost_field_to_city,/area)
+"K" = (/turf/snow{icon_state = "3"},/area)
+"L" = (/turf/floor/dirt/dirt_floor,/area)
+"M" = (/turf/city/street/road,/turf/objects/junk_low{icon_state = "spill4"},/area)
+"N" = (/mob/monster/W1A7_Frost_Field/W1A7_Frost_Field_Spawner,/turf/snow{icon_state = "1"},/area)
+"O" = (/turf/snow,/turf/floor/dirt/south_edge,/area)
+"P" = (/turf/snow,/turf/floor/dirt/inside_lleft,/turf/objects/construction_barrier/east1,/area)
+"Q" = (/turf/snow,/turf/floor/dirt/outside_lleft,/turf/objects/construction_barrier/east2,/area)
+"R" = (/turf/snow,/turf/floor/dirt/south_edge,/turf/farm/fence{icon_state = "UL"},/area)
+"S" = (/turf/snow,/turf/floor/dirt/south_edge,/turf/farm/fence{icon_state = "H3"},/area)
+"T" = (/turf/snow,/turf/objects/junk_low{icon_state = "spill3"},/area)
+"U" = (/turf/snow,/turf/objects/junk_low{icon_state = "skull"},/area)
+"V" = (/turf/snow,/turf/farm/fence{icon_state = "LL"},/area)
+"W" = (/turf/snow,/turf/snow{icon_state = "3"},/turf/farm/fence{icon_state = "H3"},/area)
+"X" = (/turf/snow,/turf/farm/fence{icon_state = "LR"},/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab
+cdefdefdefdefdefdefdefdefdefdefdefdefdefdefdefdegab
+haiaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaajab
+jaaaaaaaaaaaaaaaakaaaaaaaaaaallaaaalaaaaaaaiaaaajab
+jaaaalaaaamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahab
+jaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalaaalaaaaaaaaajab
+jaaaaaalaanaaaalaaaaaaaaaaalaaaaalaaaanaaaaaaaaajab
+jaaalaaakaaaaaaaaaaaaalaliaaaaaaaaaakaaaaaaaaaaajab
+jaaaaaaaallaaaiaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaajab
+jaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaajab
+jaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalaaaaaaaaaaaaaaaahab
+haaalaaaaaaaaaaaaaaaaaaaaaaalaaaaaaaaaaaaaaaaaaajab
+jaaaaaaaaaaaaaaaaaaaaanaaaaaaaaaaaaamaaaaaaaaaaaoab
+haalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalaaapaaaaaaaajab
+jaaaaaaaalaaaaaaaaaaaaaaaaaaaaaaaaaaalaaaaaaaaaahkb
+jaaaaaaaaaaaaaaaaaaalaaaaaaaaaaaaaaaaaaaaaaaaaaljab
+jaaaaaaaaaaaaaapaaaaaaaaaaalaaaaaaaaaiaaaaaaaaaajab
+jaaaiaaaaaaaaaaaaaaaaaaaaqaaaaaaaaaaaaaaaalaaaaaoab
+jaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalaaaaaaaaaaajab
+jaaaaaaaaqaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaakajab
+haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaiaajab
+jaaaaaaaaaaaaaaaaaalaaaaaalaaaaaaanaaaaaaiaarssstub
+jaalaaaaaaaaaaakaaaaaaaaaaaaaaaaaaaaaaaaaarvwxxxyxb
+jaaaanaaaaaaaaaaaaaaaaaaakaaaaaaaaaaaaaaakzABBBBBCb
+jaaaaaallaalllaaaaaaaaaaaaaaaaaaaaaaaiaaiaDEFBBBBCb
+jaaaaaaaaaaaalaanaaaaaaaaaaaaaaaaaalaakaairGHIIIIJb
+jaaaaaaaaaaaaaaaaaaaaamaaaaaaaaaaaaaaaaakazABBBBBCb
+hlaaaaaaaaaaaaaaaaaaaaaaaaaaaKaaaaaaaalaiazLBBMBBCb
+haaaaakaaaaaaaaaaaalaNaaaaaaaaaaaaaaaaaiaaDOPxxxxxb
+haaalaaaaaaaaalaaaalalaaalaaaaaaaaaaaiaaaakaQOOORSb
+haaaaaaaaaaaaaalaaalaaaaaaaaaaaaalaaaaaaaaaaaakajab
+jaaaaaaaaaaaaaaaaaaaaaaaaaaaallaaakaaaaaaaaaaaaajab
+jaalaaaaaplaaaaiaaaaaaaakaaaaaaaaaaaaaaaaaaaaaaaoab
+jaalalaaaaaaaaaaaaalaaaaaaaaaaaaaaaaalaaaaaaaaaajab
+jaalTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaallaaaaajab
+jaaaaaaaaaaaaaaaaaaaaaaalaaaaaaalUlaaaaaaaaaaaaahab
+jaaaaaalaaaaaaaaalaaaaaalaaaaaaaallaaaaaaaaaaaaahab
+haaaaaaaaaanaallaaaaaaaaaaalaaaaaaaaaaaaaaalaaaajab
+jaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalaaaaaaaaajab
+jamalaaaaaaaaaaaaaanaaalaaaaaaalalaaanaaaaaaaaaaoab
+jaaallaaaalaaaaaaaaaaaaaaiaaaaaaaaaaaaalaaaaaaaajab
+jaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalaaaiaaaaaaaaajab
+jaaaiaaaaaaaaaaaaaaalaaaaaaaaaaaaaaaaaakaaaaaaaahab
+jaaaaaaaaaaaaaaalaaaaaaaaaaaaaaaaaamaaalalaalaaajab
+haaaaaaaaaaaaaaaaaaaaaaalaaaaalaaaaaaaaallaaaaaajab
+haaaaakaaaaaaalaaaaaaaaaaaaaaaaaalaaaaaaaaaaaaaaoab
+jalaaaaaaaaaaaaaiaalaaaaaaaaaaaaaaaaaaaaaaaaalaajab
+jaaaaaalaaaaaaaalaaaaaaaaallaaaaaaaaaaaaaaaaaaaahab
+VfdffdefdefdefdefdefdefdefdefdefdefdefdefdeedWeeXab
+aaaaaaaaaaaaaaaaaaaaaaaaaaUaaaaaaaaaaaaaaaaaaaaaaab
+"}

@@ -1,0 +1,108 @@
+// DM Environment file for BetaQuest.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: !!!COPYRIGHT INFO!!!.dm
+DIR:
+MAP_ICON_TYPE: 0
+AUTO_FILE_DIR: ON
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Attacks"
+#define FILE_DIR "emotes"
+#define FILE_DIR "misc_art"
+#define FILE_DIR "monsters"
+#define FILE_DIR "npcs"
+#define FILE_DIR "objects"
+#define FILE_DIR "pcs"
+#define FILE_DIR "spells"
+#define FILE_DIR "terrain"
+#define FILE_DIR "terrain/farm"
+#define FILE_DIR "W1A1_City"
+#define FILE_DIR "W1A2_Sewer"
+#define FILE_DIR "W1A3_Forest"
+#define FILE_DIR "W1A4_Farm"
+#define FILE_DIR "W1A5_Factory"
+#define FILE_DIR "W1A6_Deep_Sewer"
+#define FILE_DIR "W1A7_Frost_Field"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "actions.dm"
+#include "AI_monster.dm"
+#include "arena.dm"
+#include "Bumping.DM"
+#include "client.dm"
+#include "EQUIP.DM"
+#include "Hud.dm"
+#include "macos.dm"
+#include "npc_attacks.dm"
+#include "npcs_attacks.dm"
+#include "PC.DM"
+#include "SOCIAL.DM"
+#include "specials.dm"
+#include "system.dm"
+#include "targeting.dm"
+#include "TERAIN.DM"
+#include "Turf_animated.dm"
+#include "WORLD.DM"
+#include "macros.dms"
+#include "Attacks\atks_bashing.dm"
+#include "Attacks\atks_Bgun.dm"
+#include "Attacks\atks_HtH.dm"
+#include "Attacks\atks_piercing.dm"
+#include "Attacks\atks_Sgun.dm"
+#include "Attacks\atks_slashing.dm"
+#include "Attacks\atks_throwing.dm"
+#include "Attacks\weap_bashing.dm"
+#include "Attacks\weap_Bgun.dm"
+#include "Attacks\weap_HtH.dm"
+#include "Attacks\weap_piercing.dm"
+#include "Attacks\weap_Sgun.dm"
+#include "Attacks\weap_slashing.dm"
+#include "Attacks\weap_throwing.dm"
+#include "objects\icons.dm"
+#include "objects\item_maker.dm"
+#include "objects\ob_ammo.dm"
+#include "objects\ob_arms.dm"
+#include "objects\ob_chest.dm"
+#include "objects\ob_feet.dm"
+#include "objects\ob_gear.dm"
+#include "objects\ob_hands.dm"
+#include "objects\ob_head.dm"
+#include "objects\ob_legs.dm"
+#include "objects\ob_misc.dm"
+#include "objects\ob_shield.dm"
+#include "spells\spls_advanced.dm"
+#include "spells\spls_basic.dm"
+#include "spells\spls_old.dm"
+#include "W1A1_City\npcs_W1A1.dm"
+#include "W1A1_City\Turf_W1A1_City.dm"
+#include "W1A1_City\W1A1_city.dmp"
+#include "W1A2_Sewer\npcs_W1A2.dm"
+#include "W1A2_Sewer\Turf_W1A2_Sewer.dm"
+#include "W1A2_Sewer\W1A2_sewer.dmp"
+#include "W1A3_Forest\npcs_W1A3.dm"
+#include "W1A3_Forest\Turf_W1A3_forest.dm"
+#include "W1A3_Forest\W1A3_forest.dmp"
+#include "W1A4_Farm\npcs_W1A4.dm"
+#include "W1A4_Farm\Turf_W1A4_farm.dm"
+#include "W1A4_Farm\W1A4_farm.dmp"
+#include "W1A5_Factory\npcs_W1A5.dm"
+#include "W1A5_Factory\Turf_W1A5_factory.dm"
+#include "W1A5_Factory\W1A5_factory.dmp"
+#include "W1A6_Deep_Sewer\npcs_W1A6.dm"
+#include "W1A6_Deep_Sewer\Turf_W1A6_deep_sewer.dm"
+#include "W1A6_Deep_Sewer\W1A6_deep_sewer.dmp"
+#include "W1A7_Frost_Field\npcs_W1A7.dm"
+#include "W1A7_Frost_Field\Turf_W1A7_frost_field.dm"
+#include "W1A7_Frost_Field\W1A7_frost_field.dmp"
+// END_INCLUDE
+

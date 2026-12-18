@@ -1,0 +1,16 @@
+macro
+	//Set as many custom keys as you need / want
+	q return "Custom1"
+	w return "Custom2"
+	e return "Custom3"
+	a return "Custom4"
+	s return "Custom5"
+	d return "Custom6"
+
+	//Set static macros
+	z return "Say"
+	x return "Shout"
+	c return "Who"
+	r return "Target-Nearest-Monster"
+	f return "Target-Nearest-Player"
+	v return "Target-Self"

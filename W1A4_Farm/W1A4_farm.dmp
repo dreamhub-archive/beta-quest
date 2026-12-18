@@ -1,0 +1,176 @@
+"aa" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_left,/turf/trees/four_tile_oak/lower_right,/turf/trees/four_tile_oak/upper_right,/turf/Blank_Solid,/area)
+"ab" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_right,/turf/trees/four_tile_oak/lower_left,/turf/Blank_Solid,/area)
+"ac" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_left,/turf/trees/four_tile_oak/lower_right,/turf/Blank_Solid,/area)
+"ad" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_left,/turf/trees/four_tile_oak/lower_right,/turf/trees/four_tile_oak/upper_left,/turf/Blank_Solid,/area)
+"ae" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_right,/turf/trees/four_tile_oak/upper_right,/area)
+"af" = (/turf/grass/living/g1,/area)
+"ag" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_left,/turf/trees/four_tile_oak/upper_left,/turf/Blank_Solid,/area)
+"ah" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uleft,/area)
+"ai" = (/turf/grass/living/g1,/turf/floor/dirt/north_edge,/area)
+"aj" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uright,/area)
+"ak" = (/turf/grass/living/g1,/turf/floor/dirt/west_edge,/area)
+"al" = (/turf/grass/dead,/turf/floor/dirt/south_edge,/turf/floor/dirt/inside_lleft,/turf/floor/dirt/inside_lright,/turf/floor/dirt/inside_uright,/turf/floor/dirt/inside_uleft,/area)
+"am" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uright,/area)
+"an" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "UL"},/area)
+"ao" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "H2"},/area)
+"ap" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uleft,/turf/farm/fence{icon_state = "H3"},/area)
+"aq" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "H1"},/area)
+"ar" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "UR"},/area)
+"as" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lleft,/area)
+"at" = (/turf/grass/living/g1,/turf/floor/dirt/inside_lleft,/area)
+"au" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/area)
+"av" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "L1"},/turf/floor/dirt/outside_lright,/area)
+"aw" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/upper_left,/area)
+"ax" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/upper_right,/area)
+"ay" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "R1"},/area)
+"az" = (/turf/grass/living/g1,/turf/floor/dirt/south_edge,/area)
+"aA" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lright,/area)
+"aB" = (/turf/grass/dead,/turf/floor/dirt/inside_lright,/turf/floor/dirt/inside_lleft,/area)
+"aC" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "L2"},/area)
+"aD" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_left,/area)
+"aE" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_right,/area)
+"aF" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_right,/turf/floor/dirt/outside_uleft,/area)
+"aG" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "R2"},/turf/floor/dirt/north_edge,/area)
+"aH" = (/turf/grass/dead,/turf/floor/dirt/inside_uright,/turf/floor/dirt/outside_lleft,/area)
+"aI" = (/turf/grass/dead,/turf/floor/dirt/inside_lleft,/turf/floor/dirt/inside_uleft,/area)
+"aJ" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "R1"},/turf/floor/dirt/south_edge,/area)
+"aK" = (/mob/monster/W1A4_Farm/W1A4_Farm_Spawner,/turf/grass/living/g1,/area)
+"aL" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "R2"},/area)
+"aM" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uleft,/area)
+"aN" = (/turf/floor/dirt/dirt_floor,/area)
+"aO" = (/turf/grass/living/g1,/turf/floor/dirt/inside_lright,/area)
+"aP" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "LL"},/area)
+"aQ" = (/turf/grass/living/g1,/turf/floor/dirt/north_edge,/turf/farm/fence{icon_state = "H1"},/area)
+"aR" = (/turf/grass/living/g1,/turf/farm/fence{icon_state = "LR"},/area)
+"aS" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uright,/turf/floor/dirt/inside_uleft,/area)
+"aT" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lright,/turf/floor/dirt/outside_uleft,/area)
+"aU" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/upper_left,/area)
+"aV" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/upper_right,/area)
+"aW" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_left,/area)
+"aX" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_right,/area)
+"aY" = (/turf/grass/living/g1,/turf/objects/construction_barrier/east1,/area)
+"aZ" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "1-1"},/area)
+"ba" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "1-2"},/area)
+"bb" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "1-3"},/area)
+"bc" = (/turf/city/street/sidewalk/omni,/area)
+"bd" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uright,/turf/city/street/sidewalk/west_half,/turf/objects/construction_barrier/east2,/area)
+"be" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_right,/turf/floor/dirt/inside_uleft,/area)
+"bf" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "2-1"},/area)
+"bg" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "2-2"},/area)
+"bh" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "2-3"},/area)
+"bi" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "2-1"},/turf/floor/dirt/east_edge,/area)
+"bj" = (/turf/city/street/road,/turf/zone_lines/farm_to_city,/area)
+"bk" = (/turf/city/street/road,/area)
+"bl" = (/turf/grass/living/g1,/turf/floor/dirt/north_edge,/turf/objects/construction_barrier/east1,/area)
+"bm" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uright,/turf/floor/dirt/north_edge,/area)
+"bn" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "3-1"},/area)
+"bo" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "3-2"},/area)
+"bp" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "3-3"},/area)
+"bq" = (/turf/floor/dirt/dirt_floor,/turf/objects/construction_barrier/east1,/area)
+"br" = (/turf/floor/dirt/dirt_floor,/turf/objects/construction_barrier/east2,/area)
+"bs" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lleft,/turf/floor/dirt/north_edge,/area)
+"bt" = (/turf/grass/living/g1,/turf/floor/dirt/south_edge,/turf/floor/dirt/outside_uright,/area)
+"bu" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "4-1"},/turf/floor/dirt/outside_uleft,/turf/floor/dirt/west_edge,/turf/farm/barn{icon_state = "4-1"},/area)
+"bv" = (/turf/floor/dirt/dirt_floor,/mob/monster/W1A4_Farm/W1A4_Farm_Spawner,/turf/farm/barn{icon_state = "4-2"},/area)
+"bw" = (/turf/grass/living/g1,/turf/farm/barn{icon_state = "4-3"},/turf/floor/dirt/east_edge,/turf/farm/barn{icon_state = "4-3"},/area)
+"bx" = (/turf/city/street/road_stripe_ew,/turf/zone_lines/farm_to_city,/area)
+"by" = (/turf/city/street/road_stripe_ew,/area)
+"bz" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lright,/turf/floor/dirt/south_edge,/area)
+"bA" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/turf/floor/dirt/inside_uright,/area)
+"bB" = (/turf/grass/living/g1,/turf/floor/dirt/inside_lright,/turf/objects/construction_barrier/east2,/area)
+"bC" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lright,/turf/objects/construction_barrier/east1,/area)
+"bD" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uleft,/turf/floor/dirt/south_edge,/area)
+"bE" = (/turf/grass/living/g1,/turf/floor/dirt/north_edge,/turf/floor/dirt/south_edge,/area)
+"bF" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uright,/turf/floor/dirt/south_edge,/area)
+"bG" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/turf/floor/dirt/inside_lright,/area)
+"bH" = (/turf/grass/living/g1,/turf/objects/construction_barrier/east2,/area)
+"bI" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uright,/turf/floor/dirt/outside_lleft,/area)
+"bJ" = (/turf/city/street/sidewalk/omni,/turf/trees/four_tile_oak/upper_right,/area)
+"bK" = (/turf/grass/living/g1,/turf/floor/dirt/inside_lright,/turf/city/street/sidewalk/west_half,/area)
+"bL" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lleft,/turf/floor/dirt/west_edge,/area)
+"bM" = (/turf/grass/living/g1,/turf/floor/dirt/south_edge,/turf/floor/dirt/inside_lright,/area)
+"bN" = (/turf/grass/living/g1,/turf/floor/dirt/south_edge,/turf/floor/dirt/inside_lleft,/area)
+"bO" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lleft,/turf/floor/dirt/outside_uright,/area)
+"bP" = (/turf/grass/dead,/turf/floor/dirt/inside_lleft,/turf/floor/dirt/inside_lright,/area)
+"bQ" = (/turf/grass/dead,/turf/floor/dirt/inside_uleft,/turf/floor/dirt/inside_lleft,/area)
+"bR" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "UL"},/area)
+"bS" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "H2"},/area)
+"bT" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "H3"},/area)
+"bU" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "H1"},/area)
+"bV" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "UR"},/area)
+"bW" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "L1"},/area)
+"bX" = (/turf/grass/dirt,/area)
+"bY" = (/turf/grass/dirt,/turf/farm/field{icon_state = "West"},/area)
+"bZ" = (/turf/farm/field,/area)
+"ca" = (/turf/grass/dirt,/turf/farm/field{icon_state = "East"},/area)
+"cb" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "R1"},/area)
+"cc" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "1-1"; layer = 5},/area)
+"cd" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "1-2"; layer = 5},/area)
+"ce" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "1-3"; layer = 5},/area)
+"cf" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "L2"},/area)
+"cg" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "R2"},/area)
+"ch" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "2-1"},/area)
+"ci" = (/turf/farm/well{density = 1},/area)
+"cj" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "2-3"},/area)
+"ck" = (/turf/floor/dirt/dirt_floor,/turf/farm/field{icon_state = "West"},/area)
+"cl" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "3-1"},/area)
+"cm" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "3-2"; density = 1},/area)
+"cn" = (/turf/floor/dirt/dirt_floor,/turf/farm/well{icon_state = "3-3"},/area)
+"co" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "LL"},/area)
+"cp" = (/turf/floor/dirt/dirt_floor,/turf/farm/fence{icon_state = "LR"},/area)
+"cq" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_right,/turf/trees/four_tile_oak/upper_right,/turf/trees/four_tile_oak/upper_left,/area)
+"cr" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/upper_right,/turf/trees/four_tile_oak/upper_left,/area)
+"cs" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/upper_right,/turf/trees/four_tile_oak/upper_left,/turf/trees/four_tile_oak/lower_left,/turf/trees/four_tile_oak/upper_right,/turf/Blank_Solid,/area)
+
+(1,1,1) = {"
+aaabababacababacababababacababacabababacababacababacababacababacababacababacababacababacababacababad
+aeafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafag
+aeafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafag
+aeafafafafahaiajafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafag
+aeafafafafakalamajafafafafafafafafafafafanaoapaqaoafafaqaoafafaoapaqaoarafafafafahaiajafafafafafafag
+aeafafafafasatalauafafafafafahaiajafafafavawaxafawaxafawaxafawaxafawaxayafafafafakalauafafafafafafag
+aeafafafafafasazaAafafafafafakaBamajafafaCaDaEafaDaEafaDaEafaDaEafaDaFaGajafafafasazaAafafafafafafag
+aeafafafafafafafafafafafafafakaHaIauafafafafafafafafafafafafafafafafakalauafafafafafafafafafafafafag
+aeafafafafahaiajafafafafafafasazazaAafafavawaxafawaxafawaxafawaxafawaxaJaAafafafafafafafafafafafafag
+aeafafafafakalauafafafafafafafafafafahaiaCaDaEafaDaEaKaDaEaKaDaEafaDaEaLafafafafafafafafafafafafafag
+aeafafafafasazaAafafafafafafafafafahaMaNauafafafafafafafafafafafafafafafafafafafafafafafafafafafafag
+aeafafafafafafafafafafafafafafafafakaNaOavawaxafawaxafawaxafawaxafawaxayafafafafafafafafafafafafafag
+aeafafafafafafafafahaiajafafafafafakaNauaCaDaEafaDaEafaDaEafaDaEafaDaEaLafafafafafafafafafafafafafag
+aeafafafafafafafafakalauafafafafafakaNauaPaoapaQaoahaiaqaoahaiaoapaqaoaRafafafafafafafafafafafafafag
+aeafafafafafafafafasazaAahaiajafafakaNauafafakaBamaSaNauahaMaNauafafafafafafafafafafafafafafafafafag
+aeafafafafafafafafafafafakalauafafakaNauafafakaHaIaNaOaTaMaNaOaAafafafafafafafahaiajafafafafafafafag
+aeafafafafafafafafafafafasazaAafafakaNauafafasataNaNamaMaNaOaAafafafafafafafafakalauafafafafafafafag
+aeafafafafafafafafafafafafafafafafakaNauafahaiaMaNaNaNaNaOaAafafafafafafafafafasazaAafafafafafafafag
+aeafafafafaUaVahaiajafafafafafafafakaNamaiaMaNaNaOazazazaAafafafafafafafafafafafafafafafafafafafafag
+aeafafafafaWaXakalauafafafafafafafaMaNaNaNaNaOazaAafafafafafafafafafafafafafafafafafafafafafafafafag
+aeafafafafafafasazaAafafafafafafaMaNaOazazazaAafafafafafafafafafafafahaiajafafafafafafafafafafafafag
+aEafafaYafafafafafafafafafafaUaVaNaOafafahaiajafaZbabbahaiajafaZbabbakalamaZbabbafafafafafafafafafag
+bcbcbcbdajafajafafafafafafafaWbeaNaiajafakaBamajbfbgbhakalamajbfbgbhasatalbibgbhafafafafafafafafafag
+bjbkbkaNamblbmaiaiaiaiaiaiaiaMaNaNaNamajakaHaIaubnbobpasatalaubnbobpafasazbnbobpafafafafafafafafafag
+bjbkbkbqaNbraNaNaNaNaNaNaNaNaNaNaNaNaNambsbtazaAbubvbwafasazaAbubvbwafafafbubvbwafafafafahaiajafafag
+bxbybybrbqaObzataNaNaNaNaNaNaNaNaNaNaNaNaNamaiaiaMaNamaiaiaiaiaMaNamaiaiaiaMaNbAajafafafakalauafafag
+bjbkbkaNbBbCafasazazazazazazazbDbEbFataNaNaNaNaNaNaNaNaNaNaNaNaNaNaNaNaNaNaNaNbGaAafafafasazaAafafag
+bjbkbkaNaubHafafafafafafafafafakalambIataNaNaNaNaNaNaNaOataNaOazataNaNaOataNaOaAafafafafafafafafafag
+bJbcbcbKaAafafafafafafafafafafasatalaubLaNbMazazazbNaNambOazaAafasazazaAasazaAafafafafafafafafafafag
+aeafafafafafahaiajafafafafafafafasazaTaMaNafafafafasataNamajafafafafafafafafafafafafafafafafafafafag
+aeafafafafafakbPamajafafafafaUaVafahaMaNaOaAafahaiajasataNamajafafafafafafafafafafafafafafafafafafag
+aeafafafaUaVakaHbQauafafafafaWaXahaMaNaOaAafafakalauafasataNamajafafafahaiajafafafafafafafafafafafag
+aeafafafaWaXasazazaAafafafafafafakaNaOaAafafafasazaAafafasataNamajafafakalauafafafafafafafafafafafag
+aeafafafafafafafafafafafafahaiaiaMaNauafafafafafafafafafafasataNamaiajasazaAafafafafafafafafafafafag
+aeafafafafafafafafafafafahaMaNaNaNaOaAafafafafafafafafafafafasataNaNamajafafafafafafafafafafafafafag
+aeafafafafafafafafafafahaMaNaOazazaAafafafafafahaiaiaiaiaiaiaiaMaNaNaNamaiaiaiaiaiaiaiajafafafafafag
+aeafafafafafafafafafahaMaNaOaAafafafafafafafafakbRbSbTbUbSbTbUbSbTaNbSbTbUbSbTbUbSbTbVauafafafafafag
+aeafafafafafahaiaiaiaMaNaOaAafafafafafafafafafakbWbXbYbZbZbZbZbZbZbZbZbZbZbZbZbZcabXcbauafafafafafag
+aeafafafafafakcccdceaNaOaAafafafafafafafafafafakcfbXbYbZbZbZbZbZbZbZbZbZbZbZbZbZbZcacgauafafafafafag
+aeafafafafafakchcicjaOaAafafafafafafafafafafafakbWbXckbZbZbZbZbZbZbZbZbZbZbZbZbZcabXcgauafafafafafag
+aeafafafafafakclcmcnauafafafafafafafafafafafafakcfbYbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZcacbauafafafafafag
+aeafafafafafasazazazaAafafafaUaVafafafafafafafakbWbYbZbZbZbZbZbZbZbZbZbZbZbZbZbZcabXcgauafafafafafag
+aeafafafafafafafafafafafafafaWaXafafafafafafafakcfbXbYbZbZbZbZbZbZbZbZbZbZbZbZbZbZcacgauafafafafafag
+aeafafafahaiajafafafafafafafafafafafafafafafafakcobSbTbUbSbTbUbSbTbUbSbTbUbSbTbUbSbTcpauafafafafafag
+aeafafafakalauafafafafafafafafafafafafafafafafasazazazazazazazazazazazazazazazazazazazaAafafafafafag
+aeafafafasazaAafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafahaiajafafafafafag
+aeafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafakalauafafafafafag
+aeafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafasazaAafafafafafag
+aeafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafag
+cqcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcs
+"}

@@ -1,0 +1,132 @@
+"aa" = (/turf,/area)
+"ab" = (/turf/factory/black,/area)
+"ac" = (/turf/floor/dirt/dirt_floor,/turf/walls_city/North_East_Corner,/area)
+"ad" = (/turf/floor/dirt/dirt_floor,/turf/walls_city/East_West_Strait,/area)
+"ae" = (/turf/floor/dirt/dirt_floor,/turf/walls_city/South_East_Corner,/area)
+"af" = (/turf/city/street/road,/turf/zone_lines/factory_to_city,/area)
+"ag" = (/turf/city/street/road_stripe_ns,/turf/zone_lines/factory_to_city,/area)
+"ah" = (/turf/city/street/road,/turf/floor/dirt/outside_uleft,/turf/zone_lines/factory_to_city,/area)
+"ai" = (/turf/floor/dirt/dirt_floor,/turf/walls_city/South_West_Corner,/area)
+"aj" = (/turf/floor/dirt/dirt_floor,/turf/walls_city/North_West_Corner,/area)
+"ak" = (/turf/floor/dirt/dirt_floor,/turf/walls_city/North_South_Strait,/area)
+"al" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/turf/floor/dirt/inside_lright,/area)
+"am" = (/turf/grass/living/g1,/turf/floor/dirt/south_edge,/area)
+"an" = (/turf/grass/living/g1,/turf/floor/dirt/west_edge,/turf/floor/dirt/inside_lleft,/area)
+"ao" = (/turf/city/street/road,/area)
+"ap" = (/turf/city/street/road_stripe_ns,/area)
+"aq" = (/turf/city/street/road,/turf/floor/dirt/outside_uleft,/area)
+"ar" = (/turf/floor/dirt/dirt_floor,/turf/walls_city/North_South_Strait{icon_state = "2"},/area)
+"as" = (/turf/factory/grate,/turf/factory/metal_edge_nwc,/area)
+"at" = (/turf/factory/grate,/turf/factory/metal_edge_north,/turf/objects/bench,/area)
+"au" = (/turf/factory/grate,/turf/factory/metal_edge_north,/area)
+"av" = (/turf/factory/grate,/turf/factory/metal_edge_nec,/area)
+"aw" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/area)
+"ax" = (/turf/grass/living/g1,/area)
+"ay" = (/turf/grass/living/g1,/turf/objects/junk_low{icon_state = "spill4"},/area)
+"az" = (/turf/grass/living/g1,/turf/floor/dirt/west_edge,/area)
+"aA" = (/turf/city/street/road,/turf/floor/dirt/outside_uright,/area)
+"aB" = (/turf/city/street/road,/turf/floor/dirt/west_edge,/area)
+"aC" = (/turf/factory/grate,/turf/factory/metal_edge_west,/area)
+"aD" = (/turf/factory/grate,/area)
+"aE" = (/turf/factory/grate,/turf/factory/metal_edge_east,/area)
+"aF" = (/turf/factory/grate,/turf/objects/junk_low{icon_state = "box2"},/area)
+"aG" = (/mob/monster/W1A5_Factory/Flame_Up,/turf/factory/grate,/area)
+"aH" = (/turf/city/street/road,/turf/floor/dirt/inside_uright,/area)
+"aI" = (/turf/city/street/road,/turf/floor/dirt/north_edge,/area)
+"aJ" = (/turf/city/street/road_stripe_ns,/turf/floor/dirt/north_edge,/area)
+"aK" = (/turf/city/street/road,/turf/floor/dirt/inside_uleft,/area)
+"aL" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/turf/objects/junk_high{icon_state = "postbox2"},/area)
+"aM" = (/mob/monster/W1A5_Factory/W1A5_Spawner,/turf/factory/grate,/area)
+"aN" = (/turf/factory/grate,/turf/objects/junk_low{icon_state = "spill3"},/area)
+"aO" = (/turf/grass/living/g1,/turf/floor/dirt/north_edge,/turf/floor/dirt/inside_uright,/area)
+"aP" = (/turf/grass/living/g1,/turf/floor/dirt/north_edge,/area)
+"aQ" = (/turf/grass/living/g1,/turf/floor/dirt/west_edge,/turf/floor/dirt/inside_uleft,/area)
+"aR" = (/turf/floor/dirt/dirt_floor,/turf/objects/junk_high{icon_state = "sign1"},/area)
+"aS" = (/turf/floor/dirt/dirt_floor,/area)
+"aT" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/turf/floor/dirt/inside_uright,/turf/objects/junk_high{icon_state = "sign1"},/area)
+"aU" = (/turf/floor/dirt/dirt_floor,/turf/floor/dirt/south_edge,/turf/walls_city/North_West_Corner,/area)
+"aV" = (/turf/factory/grate,/turf/factory/metal_edge_west,/turf/floor/dirt/south_edge,/turf/floor/dirt/inside_lright,/area)
+"aW" = (/turf/factory/grate,/turf/floor/dirt/south_edge,/area)
+"aX" = (/turf/factory/grate,/turf/factory/metal_edge_east,/turf/floor/dirt/south_edge,/turf/floor/dirt/inside_lleft,/area)
+"aY" = (/turf/floor/dirt/dirt_floor,/turf/floor/dirt/south_edge,/turf/walls_city/North_East_Corner,/area)
+"aZ" = (/turf/walls_city/North_South_Strait{icon_state = "door2"; opacity = 0},/turf/factory/solid,/area)
+"ba" = (/turf/walls_city/North_South_Strait{icon_state = "door"},/turf/factory/solid,/area)
+"bb" = (/turf/factory/grate,/turf/factory/metal_edge_swc,/area)
+"bc" = (/turf/factory/grate,/turf/factory/metal_edge_south,/area)
+"bd" = (/turf/factory/grate,/turf/factory/metal_edge_swc{icon_state = "A"},/area)
+"be" = (/turf/factory/grate,/turf/factory/metal_edge_sec{icon_state = "A"},/area)
+"bf" = (/turf/factory/grate,/turf/factory/metal_edge_sec,/area)
+"bg" = (/turf/factory/grate,/turf/factory/metal_edge_sec{icon_state = "A"},/turf/factory/metal_edge_nec{icon_state = "A"},/area)
+"bh" = (/turf/factory/grate,/turf/factory/metal_edge_north,/turf/factory/metal_edge_south,/area)
+"bi" = (/turf/factory/grate,/turf/factory/metal_edge_nwc{icon_state = "A"},/turf/factory/metal_edge_swc{icon_state = "A"},/area)
+"bj" = (/turf/factory/drop,/area)
+"bk" = (/turf/factory/grate,/turf/factory/metal_edge_sec{icon_state = "A"},/turf/factory/metal_edge_swc{icon_state = "A"},/area)
+"bl" = (/turf/factory/grate,/turf/factory/metal_edge_west,/turf/factory/metal_edge_east,/area)
+"bm" = (/turf/factory/grate,/turf/objects/junk_low{icon_state = "spill4"},/area)
+"bn" = (/turf/factory/grate,/turf/factory/metal_edge_nec{icon_state = "A"},/area)
+"bo" = (/turf/factory/grate,/turf/factory/metal_edge_north,/turf/factory/grate,/turf/factory/metal_edge_nwc{icon_state = "A"},/turf/factory/metal_edge_nec{icon_state = "A"},/area)
+"bp" = (/turf/factory/grate,/turf/factory/metal_edge_nwc{icon_state = "A"},/area)
+"bq" = (/turf/factory/fire_pit,/turf/factory/solid,/area)
+"br" = (/turf/factory/fire_pit,/area)
+"bs" = (/mob/monster/W1A5_Factory/Flame_Up,/turf/factory/fire_pit,/area)
+"bt" = (/turf/factory/fire_pit,/mob/monster/W1A5_Factory/Flame_Up,/turf/factory/solid,/area)
+"bu" = (/turf/factory/grate,/turf/objects/junk_low{icon_state = "gum1"},/area)
+"bv" = (/turf/factory/grate,/turf/factory/metal_edge_nec{icon_state = "A"},/turf/objects/junk_low{icon_state = "chalk2"},/turf/objects/junk_low{icon_state = "spill3"},/area)
+"bw" = (/turf/factory/grate,/turf/objects/construction_barrier/north1,/area)
+"bx" = (/turf/factory/grate,/turf/objects/construction_barrier/north2,/area)
+"by" = (/turf/factory/grate,/turf/factory/metal_edge_west,/turf/objects/construction_barrier/north1,/area)
+"bz" = (/turf/factory/grate,/turf/factory/metal_edge_east,/turf/objects/construction_barrier/north2,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabacadadadadadadadadaeafafagafahaiadadadadadadadadajababababababababababababab
+ababababababababababababakalamamamamamamamanaoaoapaoaqalamamamamamamamanarabasatauauauauauauauauavab
+abasauauauauauauauavababakawaxayaxaxaxaxaxazaAaoapaoaBawaxaxaxaxaxaxaxazarabaCaDaDaDaDaDaDaDaDaDaEab
+abaCaFaGaFaDaFaDaFaEababakawaxaxaxaxaxaxaxazaHaIaJaIaKaLaxaxaxaxaxaxaxazarabaCaDaMaDaDaDaDaDaDaDaEab
+abaCaFaFaFaFaFaFaNaEababakaOaPaPaPaPaPaPaPaQaRaSaSaSaSaTaPaPaPaPaPaPaPaQarabaCaDaDaDaDaDaDaDaDaDaEab
+abaCaFaDaFaDaFaDaFaEababaiadadadadadadadadaUaVaWaWaWaXaYadadadadadadadadaeabaCaDaDaDaDaDaDaDaDaDaEab
+abaCaFaFaFaFaFaFaFaEabababababababababababaZaCaDaDaDaEbaababababababababababaCaDaDaDaDaDaDaDaDaDaEab
+abaCaFaDaFaDaFaDaFaEababababababababababababaCaDaDaDaEabaaaaaaaaaaaaaaaaaaabaCaDaDaDaDaDaDaDaDaDaEab
+abaCaFaFaFaFaFaFaFaEababasauauauauauauavababaCaDaDaDaEabaaaaaaaaaaaaaaaaaaabaCaDaDaDaDaDaDaDaDaDaEab
+abaCaFaDaFaDaNaMaFaEababaCaMaDaDaDaDaDaEababaCaDaDaDaEabaaaaaaaaaaaaaaaaaaabaCaDaDaDaDaDaDaDaDaDaEab
+abaCaFaFaFaFaFaFaFaEababaCaDaDaDaDaDaDaEababaCaDaDaDaEabaaaaaaaaaaaaaaaaaaabaCaDaDaDaDaDaDaDaDaDaEab
+abbbbcbcbdaDaDbebcbfababaCaDaDaDaDaDaDbgbhbhbiaDaDaDaEabaaaaaaaaaaaaaaaaaaabaCaDaDaDaDaDaDaDaDaDaEab
+abbjbjbjaCaDaDaEbjbjababbbbcbcbkbcbcbcbfbjbjaCaDaDaDaEabaaaaaaaaaaaaaaaaaaabaCaDaDaDaDaDaDaDaDaMaEab
+ababababaCaDaDaEababababbjbjbjblbjbjbjbjababaCaDaDbmaEabaaaaaaaaaaaaaaaaaaabbbbcbcbcbcbcbcbdbebcbfab
+aaaaaaabaCaDaDaEabaaaaababababblababababaaabaCaDaDaDaEabaaaaaaaaaaaaaaaaaaabbjbjbjbjbjbjbjaCaEbjbjab
+aaaaaaabaCaDaDaEabababababababblababababababaCaDaDaDaEababababababababababababababababababaCaEababab
+aaaaaaabaCaDaDbnauauauauauauauboauauauauauaubpaDaDaDbnauauauauauauauauauauauauauauauauauaubpaEababaa
+aaaaaaabaCaDaDaDaDaDaDaDaDaDaDaMaDaDaDaDaDaDaDaDaDaDaDaDaDbebcbcbcbdaDaDbebcbcbcbcbcbcbcbcbdbnavabaa
+aaaaaaabaCaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaEbjbjbjaCaDaDaEbjbjbjbjbjbjbjbjaCaDaEabaa
+aaaaaaabaCaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDbnauauaubpaDaDbnauauauauavbqbqbqaCaDaEabab
+aaaaaaabbbbcbcbcbdaDaDbebcbcbcbcbcbcbcbcbcbcbdaDaDaMbebcbcbcbcbcbcbcbcbcbcbcbcbcbdaEbqbrbqaCaDbnavab
+aaaaaaabbjbjbjbjaCaDaDaEbjbjbjbjbjbjbjbjbjbjbbbcbcbcbfbjbjbjbjbjbjbjbjbjbjbjbjbjaCaEbqbsbqaCaDaDaEab
+aaaaaaabababababaCaDaDaEbqbqbqbqbqbqbqbqbqbtbjbjbjbjbjbqbqbqbqbqbqbqbqbqbqbqbqbqaCaEbqbrbqaCaDaDaEab
+aaaaaaaaaaaaaaabaCaDaDaEbqbrbrbrbrbrbrbrbrbqbqbqbqbqbqbqbrbrbrbrbrbrbrbrbrbrbrbqaCaEbqbrbqaCaDaDaEab
+aaaaaaaaaaaaaaabaCaDaDaEbqbrbsbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbsbrbrbqaCaEbqbrbqaCaDbebfab
+aaabababababababaCaDaDaEbqbrbrbrbrbrbrbrbrbqbqbqbqbqbqbqbrbsbrbrbrbrbrbrbrbrbrbqaCaEbqbsbqaCaDaEbjab
+aaabasauauavababaCaDaDaEbqbqbqbqbqbqbqbqbqbqasauauauavbqbqbqbqbqbqbqbqbqbqbqbqbqaCaEbqbqbqaCaDaEabab
+aaabaCaMaDbnauaubpaDaDbnauauauauauauauauauaubpaDaDaDbnauauauauauauauauauauauauaubpbnauauaubpaDaEabaa
+aaabaCaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaEabaa
+aaabaCaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDbebfabaa
+aaabaCaDaDaDaDaDaDaDaDaDbuaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaEbjabaa
+aaabaCaDaDbebcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbdaDaDaMbebcbcbcbcbcbcbcbcbcbcbcbcbcbdaDaDaDaDaDaEababaa
+aaabaCaDaDaEbjbjbjbjbjbjbjbjbjbjbjbjbjbjbjbjbbbcbcbcbfbjbjbjbjbjbjbjbjbjbjbjbjbjaCaDbebcbdaDaEabaaaa
+aaabaCaDaDaEababababababababababababababababbjbjbjbjbjabababababababababababababaCaDaEbjaCaDaEabaaaa
+aaabaCaDaDaEabaaaaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababababaaaaaaabaCaDaEabaCaDaEabaaaa
+aaabaCaDaDaEabaaababababababababababababaaaaaaabasauauauauauauauauauavabaaaaaaabaCaDaEabaCaDaEabaaaa
+aaabaCaDaDaEabaaabasauauauauauauauauavabaaaaaaabaCaDaDaDaDaDaDaDaDaDaEabaaaaaaabaCaDbnaubpaDaEabaaaa
+aaabaCaDaDaEabaaabaCaDaDaDaDaDaDaDaDaEabaaaaaaabaCaDbebcbcbcbcbcbdaMaEabaaaaaaabaCaDaDaDaDaDaEabaaaa
+aaabaCaDaDaEabaaabaCaDaDaDaDaDaDaDaDaEabaaaaaaabaCaDaEbjbjbjbjbjaCaDaEabababababaCaDaDaDaDaDaEababab
+aaabaCaDaDaEabaaabaCaMbebcbcbcbcbdaDaEabababababaCaDaEababababasbpaDbnauauauauaubpaDaDaDaDaDbnauavab
+aaabaCaDaDaEabaaabaCaDaEbjbjbjbjaCaDbnauauauauaubpaDaEabaaaaabaCaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaEab
+aaabaCaDaDaEabaaabaCaDaEbrbrbrbraCaDaDaDaDaDaDaDaDaDaEabaaaaabaCaDaDbebcbcbcbdaDaDbebcbcbcbdaDaDaEab
+aaabaCaDaMaEabaaabaCaDaEbrbsbrbraCaDbebcbcbcbcbcbdaDaEabaaaaabaCaDaDaEbjbjbjaCaDaDaEbjbjbjaCaDaDaEab
+aaabaCaDaDaEabaaabaCaDaEbrbrbrbraCaDaEbjbjbjbjbjaCaDaEabaaaaabaCaDaDaEbrbsbraCaDaDaEbrbsbraCaDaDaEab
+aaabaCaDaDaEabaaabaCaDbnauauauaubpaDaEabababababaCaDaEababababaCaDaDaEbrbrbraCaDaDaEbrbrbraCaDaDaEab
+aaabaCaDaDaEabaaabaCaDaDaDaDaDaDaDaDaEabaaaaaaabaCaDbnauauauaubpaDaDbvauauaubpaDaDbnauauaubpaDaDaEab
+aaabaCaDaDaEabaaabaCaDaDaDaDaDaDaDaMaEabaaaaaaabaCaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaEab
+aaabaCbwbxaEabaaabbbbcbcbcbcbcbcbcbcbfabaaaaaaabbbbcbcbcbcbcbcbdaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaMaEab
+aaabbybxbwbzabaaabbjbjbjbjbjbjbjbjbjbjabaaaaaaabbjbjbjbjbjbjbjbbbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbfab
+aaabaCaDaDaEababababababababababababababaaaaaaababababababababbjbjbjbjbjbjbjbjbjbjbjbjbjbjbjbjbjbjab
+"}

@@ -1,0 +1,127 @@
+"aa" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_left,/turf/trees/four_tile_pine/upper_right,/turf/Blank_Solid,/area)
+"ab" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_left,/turf/trees/four_tile_pine/lower_right,/area)
+"ac" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_right,/turf/trees/four_tile_pine/lower_left,/area)
+"ad" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_left,/turf/trees/four_tile_pine/lower_right,/turf/trees/four_tile_pine/upper_left,/turf/Blank_Solid,/area)
+"ae" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_right,/turf/trees/four_tile_pine/upper_right,/area)
+"af" = (/turf/grass/living/g1,/area)
+"ag" = (/turf/grass/living/g1,/turf/trees/small_oak_tree{icon_state = "stump"},/area)
+"ah" = (/turf/grass/living/g1,/turf/trees/small_oak_tree,/area)
+"ai" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/a_upper_left,/area)
+"aj" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/b_upper_center,/area)
+"ak" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/c_upper_right,/area)
+"al" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_left,/turf/trees/four_tile_pine/upper_left,/turf/Blank_Solid,/area)
+"am" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/upper_left,/area)
+"an" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/upper_right,/area)
+"ao" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/a_upper_left,/area)
+"ap" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/b_upper_center,/area)
+"aq" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/c_upper_right,/area)
+"ar" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/upper_left,/area)
+"as" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/upper_right,/area)
+"at" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/d_middle_left,/area)
+"au" = (/turf/trees/nine_tile_oak2/e_middle_center,/area)
+"av" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/f_middle_right,/area)
+"aw" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_left,/area)
+"ax" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_right,/area)
+"ay" = (/mob/monster/W1A3_Forest/W1A3_Orc_Spawner,/turf/grass/living/g1,/area)
+"az" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/d_middle_left,/area)
+"aA" = (/turf/trees/nine_tile_oak/e_middle_center,/area)
+"aB" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/f_middle_right,/area)
+"aC" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_left,/area)
+"aD" = (/turf/grass/living/g1,/turf/trees/four_tile_oak/lower_right,/area)
+"aE" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/g_lower_left,/area)
+"aF" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/h_lower_center,/area)
+"aG" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak2/i_lower_right,/area)
+"aH" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/g_lower_left,/area)
+"aI" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/h_lower_center,/area)
+"aJ" = (/turf/grass/living/g1,/turf/trees/nine_tile_oak/i_lower_right,/area)
+"aK" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uleft,/area)
+"aL" = (/turf/grass/living/g1,/turf/floor/dirt/north_edge,/area)
+"aM" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uright,/area)
+"aN" = (/turf/grass/living/g1,/mob/monster/W1A3_Forest/W1A3_Orc_Spawner,/turf/floor/dirt/inside_uleft,/area)
+"aO" = (/turf/floor/dirt/dirt_floor,/area)
+"aP" = (/turf/grass/living/g1,/mob/monster/W1A3_Forest/W1A3_Orc_Spawner,/turf/floor/dirt/inside_uright,/area)
+"aQ" = (/turf/grass/living/g1,/turf/floor/dirt/west_edge,/area)
+"aR" = (/turf/grass/living/g1,/turf/floor/dirt/inside_lright,/area)
+"aS" = (/turf/grass/living/g1,/turf/floor/dirt/south_edge,/area)
+"aT" = (/turf/grass/living/g1,/turf/floor/dirt/inside_lleft,/area)
+"aU" = (/turf/grass/living/g1,/turf/floor/dirt/east_edge,/area)
+"aV" = (/turf/grass/living/g1,/turf/trees/small_oak_tree{icon_state = "burning"},/area)
+"aW" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uright,/area)
+"aX" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uleft,/area)
+"aY" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lleft,/area)
+"aZ" = (/turf/grass/living/g1,/mob/monster/W1A3_Forest/W1A3_Orc_Spawner,/turf/floor/dirt/inside_lleft,/area)
+"ba" = (/turf/grass/living/g1,/mob/monster/W1A3_Forest/W1A3_Orc_Spawner,/turf/floor/dirt/inside_lright,/area)
+"bb" = (/turf/grass/living/g1,/turf/floor/dirt/outside_lright,/area)
+"bc" = (/turf/grass/living/g1,/turf/floor/dirt/outside_uleft,/turf/objects/construction_barrier/north1,/area)
+"bd" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uleft,/turf/objects/construction_barrier/north2,/area)
+"be" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uleft,/turf/city/street/sidewalk/south_half,/area)
+"bf" = (/turf/floor/dirt/dirt_floor,/turf/objects/construction_barrier/north1,/area)
+"bg" = (/turf/floor/dirt/dirt_floor,/turf/objects/construction_barrier/north2,/area)
+"bh" = (/turf/grass/living/g1,/turf/floor/dirt/inside_uright,/turf/city/street/sidewalk/south_half,/area)
+"bi" = (/turf/city/street/sidewalk/omni,/area)
+"bj" = (/turf/city/street/road,/turf/objects/construction_barrier/north1,/area)
+"bk" = (/turf/city/street/road,/turf/objects/construction_barrier/north2,/area)
+"bl" = (/turf/city/street/road_stripe_ns,/area)
+"bm" = (/turf/city/street/road,/area)
+"bn" = (/turf/city/street/sidewalk/omni,/turf/objects/construction_barrier/north1,/area)
+"bo" = (/turf/grass/living/g1,/turf/objects/construction_barrier/north2,/area)
+"bp" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_right,/turf/trees/four_tile_pine/upper_right,/turf/trees/four_tile_pine/upper_left,/area)
+"bq" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/upper_right,/turf/trees/four_tile_pine/upper_left,/area)
+"br" = (/turf/city/street/sidewalk/omni,/turf/trees/four_tile_pine/upper_right,/area)
+"bs" = (/turf/city/street/road,/turf/zone_lines/forest_to_city,/area)
+"bt" = (/turf/city/street/road_stripe_ns,/turf/zone_lines/forest_to_city,/area)
+"bu" = (/turf/city/street/sidewalk/omni,/turf/trees/four_tile_pine/upper_left,/area)
+"bv" = (/turf/grass/living/g1,/turf/trees/four_tile_pine/lower_left,/turf/trees/four_tile_pine/upper_left,/turf/trees/four_tile_pine/upper_right,/turf/Blank_Solid,/area)
+
+(1,1,1) = {"
+aaabacabacabacababacabacabacabacabacabacabacabacabacababacabacabacababacabacabacababacabacabacabacad
+aeafafafafafafafafafafafafafafagafafafafafahafagafafafafafafafafafafafafafafafafafafafafafafaiajakal
+aeafamanafafahafafamanafafahafafafaoapaqafafafafafahafamanafafafafarasafafafafafahafaoapaqafatauaval
+aeafawaxafafafayafawaxafafafafahafazaAaBafafarasafafafawaxafafafafaCaDafafafafayafafazaAaBafaEaFaGal
+aeafafarasafafafafafafafafafafafafaHaIaJafagaCaDafafafafafaoapaqafafafafafafafafafafaHaIaJafahafafal
+aeafafaCaDafagafafafahafarasafamanafafafafafafafafaiajakafazaAaBafafafafafafagafamanafafafafafafafal
+aeafahafafafafaoapaqafafaCaDafawaxafaiajakafahafafatauavafaHaIaJafafafamanafafafawaxafafafafamanafal
+aeafafafayafafazaAaBafafafafafafafafatauavafafafafaEaFaGafafafafafafafawaxafafafafafafahafayawaxafal
+aeaiajakafafafaHaIaJafahafafafahafafaEaFaGafafahafahafafafafafahafafafafafaiajakafafafafafafafafafal
+aeatauavafafafafafafafafafafafafafafafafafahafafafafafahafafafafafaoapaqafatauavafamanafafafafahafal
+aeaEaFaGamanafahafafagaoapaqafafamanafafafaKaLaLaLaLaLaMafafafafafazaAaBafaEaFaGafawaxafafaoapaqafal
+aeafafafawaxafafafafafazaAaBafafawaxafahaKaNaOaOaOaOaOaPaMahafafafaHaIaJafafafafafafafafafazaAaBafal
+aeafagafafafafafarasafaHaIaJafahafafafafaQaOaRaSaSaSaTaOaUafafafafafafafafafaoapaqafafafafaHaIaJafal
+aeafafaoapaqafafaCaDafafafafafafafafahafaQaOaUafafafaQaOaUafahafafahafafafafazaAaBafafaiajakafafafal
+aeafafazaAaBafafafafafahafafafafafafafafaQaOaUafaVafaQaOaUafafafafafafafafafaHaIaJafafatauavafamanal
+aeafafaHaIaJafafafafafafafafaiajakafahafaQaOaUafafafaQaOaUafahafafafaoapaqafafafagafafaEaFaGafawaxal
+aeafagafafahafamanafafafafafatauavafafafaQaOaWaLaLaLaXaOaUafafafagafazaAaBafafafafafafafafafafafafal
+aeafafafafafafawaxafafafarasaEaFaGafafahaYaZaOaOaOaOaObabbahafafafafaHaIaJafamanafaoapaqafafafafafal
+aeafarasafafagafaiajakafaCaDafafafafafafafaYaSaSaSaSaSbbafafafafafafafafafafawaxafazaAaBafafahafafal
+aeafaCaDaiajakafatauavafafafafafamanafafafahafafafafafahafafarasafahafafafafafafafaHaIaJafafafafafal
+aeafafafatauavafaEaFaGafahafafafawaxaiajakafafahafahafafafafaCaDafafaiajakafafafafafafafamanafafafal
+aeafahafaEaFaGafafafafafafafafafafafatauavafafafafafafaiajakafafafafatauavafafafarasafafawaxafafafal
+aeafafafafafafafarasafagafafafafahafaEaFaGafafafamanafatauavafagafafaEaFaGamanafaCaDafafafafafafagal
+aeafafafaoapaqafaCaDafafafamanafafafafafafafarasawaxafaEaFaGafafafafafafafawaxafafafafafaoapaqafafal
+aeafafafazaAaBafafafafafafawaxafafafafahafafaCaDafafafafafamanafafafafafafaiajakamanafafazaAaBafafal
+aeahafafaHaIaJafafafafahafafafafaiajakafafafafafaoapaqafafawaxafafaiajakafatauavawaxafafaHaIaJafafal
+aeafafafafafafafagafafafafafafafatauavafafafafagazaAaBafafafafafafatauavafaEaFaGafafafafafafafafafal
+aeafafamanafahafafaoapaqafafahafaEaFaGafaoapaqafaHaIaJafafafafahafaEaFaGafafafafafagafahafafafafafal
+aeafagawaxafafafafazaAaBafafafafafafafafazaAaBafafafafafahafafafafafafafafafafaoapaqafafafafafafafal
+aeafafafafafafafafaHaIaJafafafafafafafafaHaIaJafarasafafafafahamanafafafahafafazaAaBafafafamanafafal
+aeagaiajakafarasafafafamanafafafarasafafafafafafaCaDafafafafafawaxafafafafafafaHaIaJafafafawaxafafal
+aeafatauavafaCaDafafafawaxafafafaCaDafafafayafafafafayafafafafafafaoapaqafafahafafafafafafafafafafal
+aeafaEaFaGafafafafagafafafafafafafafafafafafafafafafafafafarasafafazaAaBafafafafafafarasafafafahafal
+aeafafafafafafafafafafafafafahaiajakafafarasafafaoapaqafafaCaDafafaHaIaJafafafafafafaCaDafafafafafal
+aeafahafafafayafaiajakafafafafatauavafafaCaDafafazaAaBafafafafafafafafafaiajakafafayafafafafafafafal
+aeafafafafafafafatauavafafafafaEaFaGamanafafafafaHaIaJahafafafafafahafafatauavafafafafafafarasafafal
+aeafafafamanafafaEaFaGafaoapaqafafafawaxafafarasafafafafaoapaqafafafafafaEaFaGamanafafafafaCaDafafal
+aeamanafawaxayafafafafafazaAaBafafagafafafafaCaDafafafafazaAaBafaoapaqafafafafawaxafafafafafaiajakal
+aeawaxafafafafafagafafafaHaIaJafafafaiajakafafafafaoapaqaHaIaJafazaAaBafarasafafafayafafagafatauaval
+aeafafafafafafafafafafahafafafarasafatauavafafafafazaAaBafafafafaHaIaJafaCaDafafafafafafafafaEaFaGal
+aeafafafahafafaiajakafafafafafaCaDafaEaFaGafahafafaHaIaJafafarasafafafafafafafafafafahafafafafafafal
+aeafafafafafafatauavafafafafagafafahafafafafafaKaLaMafafafafaCaDafafagamanafaiajakafafafafafafahafal
+aeafagafaoapaqaEaFaGafafafafaiajakafafamanafaKaXaOaWaMafahafafafafafafawaxafatauavafafaoapaqafafafal
+aeafafafazaAaBafafafagafafafatauavafafawaxbcbdaOaOaOaWaMafafafamanaoapaqafafaEaFaGafafazaAaBafafafal
+aeafafafaHaIaJafafafafafamanaEaFaGafagafafbeaOaOaObfbgbhafafafawaxazaAaBafafafafafahafaHaIaJafagafal
+aeafaoapaqafamanafahafafawaxafafafafafafafbibjbkblbmbmbiafafafafafaHaIaJafafarasafafafafafaiajakafal
+aeafazaAaBafawaxafafafafafafafafafamanafafbibmbmblbmbmbnboarasafafafafafafafaCaDafafafafafatauavafal
+aeafaHaIaJafafafafafafagafafahafafawaxafafbibmbmblbmbmbiafaCaDafafafarasafahafafafafafahafaEaFaGafal
+aeafafafafafafafafafafafafafafafafafafafafbibmbmblbmbmbiafafafafafafaCaDafafafafafafafafafafafafafal
+bpbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbrbsbsbtbsbsbubqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbqbv
+"}

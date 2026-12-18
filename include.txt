@@ -1,0 +1,2 @@
+Deadron.BaseCamp version=23
+Deadron.CharacterHandling version=12

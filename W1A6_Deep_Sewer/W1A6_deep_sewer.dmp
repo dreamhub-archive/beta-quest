@@ -1,0 +1,103 @@
+"a" = (/turf/walls_sewer/solid,/area/sewer)
+"b" = (/turf/walls_sewer/solid,/area)
+"c" = (/turf/water/sewer,/turf/walls_sewer/outer_nw_corner,/area)
+"d" = (/turf/water/sewer,/turf/walls_sewer/outer_ne_corner,/area)
+"e" = (/turf/water/sewer,/turf/walls_sewer/north_bottom,/area)
+"f" = (/turf/floor/wood_floor,/mob/npc/Trainer/Zombie_Trainer,/turf/walls_sewer/outer_nw_corner,/area)
+"g" = (/turf/floor/wood_floor,/turf/walls_sewer/north_bottom,/area)
+"h" = (/turf/water/sewer,/turf/floor/wood/east_edge,/turf/walls_sewer/north_bottom,/area)
+"i" = (/turf/water/sewer,/turf/walls_sewer/west_bottom,/area)
+"j" = (/turf/water/sewer,/turf/walls_sewer/east_bottom,/area)
+"k" = (/turf/water/sewer,/turf/walls_sewer/inner_nw_corner,/area)
+"l" = (/turf/water/sewer,/turf/walls_sewer/inner_se_corner,/area)
+"m" = (/turf/water/sewer,/turf/walls_sewer/outer_se_corner,/area)
+"n" = (/turf/water/sewer,/area)
+"o" = (/turf/water/sewer,/turf/walls_sewer/inner_ne_corner,/area)
+"p" = (/turf/floor/wood_floor,/turf/walls_sewer/west_bottom,/area)
+"q" = (/turf/water/sewer,/turf/floor/wood/south_edge,/turf/floor/wood/east_edge,/area)
+"r" = (/turf/water/sewer,/turf/floor/wood/north_edge,/area)
+"s" = (/turf/water/sewer,/turf/walls_sewer/south_bottom,/area)
+"t" = (/turf/water/sewer,/turf/walls_sewer/inner_sw_corner,/area)
+"u" = (/mob/monster/W1A6_Deep_Sewer/W1A6_Deep_Sewer_Slime_Spawner,/turf/water/sewer,/area)
+"v" = (/turf/water/sewer,/turf/floor/wood/south_edge,/turf/walls_sewer/west_bottom,/area)
+"w" = (/turf/water/sewer,/turf/floor/wood/west_edge,/area)
+"x" = (/turf/floor/wood_floor,/turf/rope_up,/area)
+"y" = (/turf/water/sewer,/turf/floor/wood/east_edge,/area)
+"z" = (/turf/water/sewer,/turf/walls_sewer/outer_sw_corner,/area)
+"A" = (/turf/floor/wood_floor,/area)
+"B" = (/turf/water/sewer,/turf/floor/wood/north_edge,/turf/floor/wood/east_edge,/area)
+"C" = (/turf/water/sewer,/turf/floor/wood/south_edge,/area)
+"D" = (/turf/water/sewer,/turf/floor/wood/west_edge,/turf/floor/wood/south_edge,/area)
+"E" = (/turf/water/sewer,/turf/floor/wood/west_edge,/turf/floor/wood/north_edge,/area)
+"F" = (/turf/water/sewer,/turf/floor/dirt/outside_uleft,/area)
+"G" = (/turf/water/sewer,/turf/floor/dirt/north_edge,/area)
+"H" = (/turf/water/sewer,/turf/floor/dirt/outside_uright,/area)
+"I" = (/turf/water/sewer,/turf/floor/dirt/inside_uleft,/area)
+"J" = (/turf/floor/dirt/dirt_floor,/area)
+"K" = (/turf/water/sewer,/turf/floor/dirt/inside_uright,/area)
+"L" = (/turf/water/sewer,/turf/floor/dirt/west_edge,/area)
+"M" = (/turf/grass/dead,/turf/floor/dirt/inside_lleft,/mob/monster/W1A6_Deep_Sewer/W1A6_Deep_Sewer_Tenticle_Spawner,/turf/floor/dirt/inside_uright,/area)
+"N" = (/turf/water/sewer,/turf/floor/dirt/east_edge,/area)
+"O" = (/turf/water/sewer,/turf/floor/dirt/outside_lleft,/area)
+"P" = (/turf/water/sewer,/turf/floor/dirt/inside_lleft,/area)
+"Q" = (/turf/water/sewer,/turf/floor/dirt/inside_lright,/area)
+"R" = (/turf/water/sewer,/turf/floor/dirt/outside_lright,/area)
+"S" = (/turf/water/sewer,/turf/floor/dirt/south_edge,/area)
+"T" = (/turf/grass/dead,/turf/floor/dirt/inside_lright,/mob/monster/W1A6_Deep_Sewer/W1A6_Deep_Sewer_Tenticle_Spawner,/turf/floor/dirt/inside_uright,/area)
+"U" = (/turf/grass/dead,/turf/floor/dirt/inside_lleft,/mob/monster/W1A6_Deep_Sewer/W1A6_Deep_Sewer_Tenticle_Spawner,/turf/floor/dirt/inside_uleft,/area)
+"V" = (/turf/grass/dead,/turf/floor/dirt/inside_uleft,/mob/monster/W1A6_Deep_Sewer/W1A6_Deep_Sewer_Tenticle_Spawner,/turf/floor/dirt/inside_lright,/area)
+"W" = (/turf/water/sewer,/turf/floor/dirt/outside_lright,/turf/walls_sewer/inner_se_corner,/area)
+"X" = (/turf/water/sewer,/turf/floor/dirt/outside_lleft,/turf/walls_sewer/inner_sw_corner,/area)
+
+(1,1,1) = {"
+aaaaaaabbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbb
+abbbbbcdbbcedbbceeeeeeeeeedbbbbfgheeeeeeeeeeeeeedb
+abbbbbijbcklmbbinnnnnnnnnnoedbbpqnnnnnnnnnnnnrnnjb
+bbbbcekjbilmbbcknnnlstnnunnnjbbvnnnnrrnnnrnnwxynjb
+bbceknnoekjbbcknnlsmbztnnnnnjbbinnnwAABnwAynnCnnjb
+bcknnnnnnlmbcknnnjbbbbztnnlsmbbinnnnCDAynCnnrnnnjb
+binnnnnnlmbbinnnlmbbbbbinlmbbbcknnrnnnCnnnnwAynnjb
+binnnnlsmbbbinnnjbbbbbbinjbbbbinnwAynnrnnrnnCnnnjb
+binunlmbbbceknnlmbbbbbbinjbbbbinnnCnnEAywAynnrnnjb
+binnnjbbceknnlsmbbbbbbcknoedbbinnnnrEAAywAynwAynjb
+binnnjbcknlssmbbbbbceeknnnlmbbinnnwAAAAynCrnnCnnjb
+binnnoeknlmbbbbbceeknnnnnlmbbbztnnnCCDAynwAynnnnjb
+bzstnnnnnjbbbbceknnnnnnnnjbbbbbinnnnnwAynnCnnnnnjb
+bbbzstnnlmbbbcknnnnnlsstlmbbbbbinnnnnnCnnnnnnnnnjb
+bbbbbztnjbbbbinnnnnnjbbijbbbbbbztnnnnnnnnnnnnrnnjb
+bbbbbbinjbbceknnnnnnodbzmbbbbbbbinnnnnnnnnnnwAynjb
+bbbbbbilmbbinnnnnlsstjbbbbceedbbinnnnnnnnnnnnCnnjb
+abbbbckjbbcklssstjbbzmbbbcknnoeeknnnnnnlssstlsssmb
+acdbcknjbbzsmbbbzmbbbbbbcknnnnnnnnlssssmbbbzmbbbbb
+bioeknnodbbbbbbbbbbbceeeknnnnnnnnnjbbbbbbbbbbbbbbb
+binnnnnnodbbbbceeeeeknnnnnlsstnnnnjbbbbbbbbbbbcdbb
+binnnnnnnoeeeeknlsstnnunnlmbbinnnnoedbbbbbbbbbijbb
+binnlstnnnnnnnnlmbbinnnnlmbbcknnnnnnodbbbbceeekjbb
+binnjbzssstnnnlmbbcknnnlmbbbinnnnnnnnjbbbcknnnnodb
+binnjbbbbbztnnjbbcknnnlmbbbbztnnnnnnnjbbbinnnnnnjb
+binnjbcedbbinnoeeknnnnjbbbbbbztnnnnnnoeeeknnnnnnja
+binnoeknoeeknnnnnnnnnnjbcedbbbinnnnnnnnnnnnnnnnnja
+binnnnnnnnnnnnnnnnnnnnoeknodbbinnnnnnnnnnunnnnnnja
+binnnnnnnnnnnnnnnnnnnnnnnnnoeeknnnnnnnnnnnnnnnnnja
+bztnnnnnnunnnlssstnnnnnnnnnnnnnnnlssstnnnnnnnnnnja
+bbztnnnnnnnnlmbbbzsstnnnnnnnnnnnnjbbbztnnlstnnnnja
+bbbztnnnnnlsmbbbbbbbzstnunnnnnnnnoedbbzssmbinnnnjb
+bbbbzstnlsmbbbbbbbbbbbinnnnnnlstnnnodbbbbbbinnnnjb
+bbbbbbzsmbbbbceeeedbbbinnnnnnjbzsstnodbbbceknnnnjb
+bbbbbbbbbbceeknnnnoedbztnlstnjbbbbztnodbcknnnlssmb
+bbbbbbbbbcknFGHnnnnnjbbzsmbinoedbbbztnoeknnlsmbbbb
+bbbbbbbbcknFIJKHnnnnodbbbbbinnnodbbbztnnnnlmbbbbbb
+bbbbbbbcknnLJMJNnnnnnodbbbcknnnnodbbbinnnlmbbbcedb
+bbbbbbcknnnOPJQRnnnnnnjbbcknnnnnnoeeekunlmbbbcknjb
+bbbbceknnnnnOSRnnnnnnnodbinnnnnnnnnnnnnnjbbbcknnjb
+bbbcknnnnnnnnnnnnnnnnnnoeknnnnnnlsstnnnnjbbcknnnjb
+bbbinnFGGHnnnnnFGHnnnnnnnnnnnnnlmbbztnnnoeeknnnnjb
+bbbinFIJJKHnnnFIJKHnnnnlstnnnnlmbbbbzstnnnnnnnnnjb
+bbcknLJTUJNlstLJVJNnnlsmbinnnnjbbcdbbbztnnnnnlssmb
+bcknnOPJJQWmbzXPJQRnlmbbbinnnlmbckoedbbztnnnlmbbbb
+bztnnnOSSWmbbbzXSRnlmbbbcknnnjbbinnnodbbinnlmbbbbb
+bbzstnnnlmbbbbbztnlmbbbbztnnlmbcknnnnoeeknnjbbbbbb
+bbbbztnlmbbbbbbbzsmbbbbbbztnjbbinnnnnnnnnnnjbbbbbb
+bbbbbzsmbbbbbbbbbbbbbbbbbbzsmbbzsssssssssssmbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+"}
